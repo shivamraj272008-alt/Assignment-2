@@ -1,0 +1,142 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+/* Body */
+body {
+    margin: 20px;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    color: black;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #0750ad;
+    color: white;
+    padding: 5px;
+    position: relative;
+}
+
+header h2 {
+    margin: 5px;
+}
+
+/* Navigation */
+nav {
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    right: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    font-size: 12px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    padding: 10px;
+    position: static;
+}
+
+section h3 {
+    color: black;
+}
+
+/* Profile Image */
+.profile {
+    position: relative;
+    margin: 20px auto;
+}
+
+.profile img {
+    width: 170px;
+    height: 270px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Paragraph */
+p {
+    font-size: 12px;
+}
+
+/* Horizontal Line */
+hr {
+    border: 1px solid lightgray;
+}
+
+/* Skills Table */
+table {
+    width: 50%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #0750ad;
+    color: white;
+}
+
+td, th {
+    border: 1px solid #0750ad;
+    padding: 8px;
+    font-size: 12px;
+}
+
+/* Projects */
+.project {
+    width: 50%;
+    margin: 10px auto;
+    padding: 10px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px lightgray;
+}
+
+/* Contact Form */
+input, textarea {
+    width: 95%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+/* Send Button */
+button {
+    background-color: #0750ad;
+    color: white;
+    padding: 8px 35px;
+    border: none;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #003575;
+}
+
+/* Back To Top */
+.top-button {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background-color: #0750ad;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* Footer */
+footer {
+    height: 5px;
+    background-color: #0750ad;
+}
